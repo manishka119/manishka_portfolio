@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build website",
+      "type": "shell",
+      "command": "g++ -std=c++17 build.cpp -o build && ./build",
+      "windows": { "command": "g++ -std=c++17 build.cpp -o build.exe; if ($?) { .\\build.exe }" },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}
